@@ -1,4 +1,4 @@
-# Bevilles Shipment List and Tags
+# WallaceBishop Shipment List and Tags
 
 A simple web tool that automates updating and checking **Shipment List** Excel files against **PO Confirmation** files on your network drive. Instead of manually looking up SKU numbers, descriptions, and prices row by row, you upload one file and get back an updated Shipment List, a Labels file, and a full check report.
 
